@@ -1,0 +1,6 @@
+{
+  "name": "Local Market Radar",
+  "description": "Explore public web search results for any business category and city to see what local competitors highlight online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
